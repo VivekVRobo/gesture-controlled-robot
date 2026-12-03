@@ -96,6 +96,8 @@ Firmware lives at:
 
 [`firmware/robot_receiver/robot_receiver.ino`](firmware/robot_receiver/robot_receiver.ino)
 
+Serial framing and rate-limiting semantics are documented in [`docs/SERIAL_PROTOCOL.md`](docs/SERIAL_PROTOCOL.md).
+
 ## Deterministic software evidence
 
 Run:
