@@ -7,7 +7,7 @@ from .gestures import Command
 
 
 def encode_command(command: Command) -> bytes:
-    return f"{command.value}\\n".encode("ascii")
+    return f"{command.value}\n".encode("ascii")
 
 
 @dataclass
